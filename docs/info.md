@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+It counts.
 
 ## How to test
 
-Explain how to use your project
+Connect a 7-segment display and pray
 
 ## External hardware
 
